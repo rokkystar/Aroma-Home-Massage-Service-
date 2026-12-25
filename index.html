@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aroma Home Massage Service | Sector 66 Gurugram</title>
+  <meta name="description" content="Aroma Home Massage Service in Sector 66, Gurugram. Male-to-female massage therapy, body-to-body session, back, shoulder, oil & home visit." />
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --surface: #ffffff;
+      --ink: #1b2421;
+      --muted: #5a6661;
+      --accent: #1f5c4d;
+      --accent-dark: #154237;
+      --gold: #b88b4a;
+      --border: #e3dfd6;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(27, 36, 33, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 18px; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--accent);
+      letter-spacing: 0.3px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-whatsapp { background: #16a34a; color: #fff; }
+    .btn-whatsapp:hover { background: #15803d; }
+    .btn-outline { border: 1.5px solid var(--accent); color: var(--accent); background: transparent; }
+
+    /* Hero */
+    .hero {
+      padding: 48px 0;
+      background: linear-gradient(135deg, #12362d 0%, #23584b 100%);
+      color: #fff;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 14px; }
+    .hero p { color: rgba(255, 255, 255, 0.9); margin-bottom: 22px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 3px solid rgba(255, 255, 255, 0.2);
+      aspect-ratio: 4 / 3;
+      box-shadow: var(--shadow);
+      background: #1b3d34;
+    }
+
+    /* Sections */
+    section { padding: 54px 0; }
+    .section-head { margin-bottom: 26px; }
+    .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); color: var(--accent); margin-bottom: 6px; }
+    .section-head p { color: var(--muted); }
+
+    /* Cards & Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .card-media { aspect-ratio: 4 / 3; background: #e8ecea; }
+    .card-body { padding: 16px; }
+    .card-body h3 { font-size: 1.05rem; margin-bottom: 6px; }
+    .card-body p { font-size: 0.9rem; color: var(--muted); }
+    .price-tag {
+      display: inline-block;
+      margin-top: 10px;
+      font-weight: 700;
+      color: var(--accent);
+      background: #edf5f2;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+
+    /* Rate Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: var(--accent); color: #fff; font-size: 0.92rem; }
+    tr:last-child td { border-bottom: none; }
+
+    /* Booking & Map */
+    .booking-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .field label { font-size: 0.88rem; font-weight: 600; }
+    .field input, .field select, .field textarea {
+      padding: 11px 12px;
+      border: 1px solid #cfd6d2;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+    .map-frame {
+      width: 100%;
+      min-height: 410px;
+      border: 0;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    /* FAQ */
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin-bottom: 12px;
+    }
+    summary { font-weight: 700; cursor: pointer; color: var(--accent); }
+    details p { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
+
+    /* Footer */
+    footer {
+      background: #14221d;
+      color: #dce5e1;
+      padding: 40px 0 84px;
+      font-size: 0.92rem;
+    }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px; }
+    footer h4 { color: #fff; margin-bottom: 10px; }
+
+    /* Floating Buttons */
+    .floating-cta {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 90;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .float-btn {
+      padding: 12px 16px;
+      border-radius: 999px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .float-call { background: var(--accent); }
+    .float-wa { background: #16a34a; }
+
+    @media (max-width: 1024px) {
+      .grid-5 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .hero-grid, .grid-2, .grid-3, .grid-5, .footer-grid, .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">Aroma Home Massage Service</a>
+      <nav class="nav-links">
+        <a href="#space">Shop &amp; Reception</a>
+        <a href="#sessions">Male-to-Female Sessions</a>
+        <a href="#rates">Rate List</a>
+        <a href="#booking">Book on WhatsApp</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="tel:+919289131378" class="btn btn-primary">Call +91 92891 31378</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Sector 66, Gurugram • Male-to-Female &amp; Body-to-Body</span>
+        <h1>Aroma Home Massage Service</h1>
+        <p>
+          Relaxing male-to-female massage karte hue sessions, body-to-body therapy, back, shoulder, oil aur home visit near Emaar The Palm Square, Golf Course Ext Rd. Instant WhatsApp booking ke saath.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-whatsapp">Book on WhatsApp</a>
+          <a href="#rates" class="btn btn-outline" style="color:#fff;border-color:#fff;">View Rate List</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <!-- HERO PIC CODE: Male to Female Massage Karte Huye -->
+        <img
+          id="pic-hero"
+          src="https://www.slkimgs.com/biz-live/img/photos-11530421-17827152567583384.jpeg"
+          data-label="Hero - Male to Female Massage"
+          onerror="fallbackPic(this)"
+          alt="Aroma Home Massage Service Hero - Male to Female Massage Session"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop Outside, Reception & Client Welcome -->
+  <section id="space">
+    <div class="container">
+      <div class="section-head">
+        <h2>Shop Outside, Reception &amp; Client Welcome</h2>
+        <p>G-21 Of Side Emaar The Palm Square, Golf Course Ext Rd, Sector 66, Gurugram, Haryana 122101</p>
+      </div>
+      <div class="grid-3">
+        <!-- SHOP OUTSIDE PIC CODE -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-shop-outside"
+              src="https://edocarchitects.com/wp-content/uploads/2025/11/spa-wellness-center-interior-design-reception-welcome-lounge-01-700x467.jpg"
+              data-label="Shop Outside - Emaar Palm Square"
+              onerror="fallbackPic(this)"
+              alt="Aroma Home Massage Service Shop Outside View Gurugram"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Shop Outside View</h3>
+            <p>Easy-to-reach entrance near Emaar The Palm Square, Golf Course Ext Rd, Sector 66.</p>
+          </div>
+        </article>
+
+        <!-- RECEPTION PIC CODE -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-reception"
+              src="https://edocarchitects.com/wp-content/uploads/2025/11/spa-wellness-center-interior-design-reception-welcome-lounge-01-700x467.jpg"
+              data-label="Reception Area - Gurugram Studio"
+              onerror="fallbackPic(this)"
+              alt="Aroma Home Massage Service Reception Desk"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Reception Desk</h3>
+            <p>Clean, quiet check-in lounge jahan aap session duration aur preferences confirm kar sakte hain.</p>
+          </div>
+        </article>
+
+        <!-- CLIENT WELCOME PIC CODE: Male to Female Welcome -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-welcome"
+              src="https://www.slkimgs.com/biz-live/img/photos-11530421-17827152567583384.jpeg"
+              data-label="Male to Female Welcome"
+              onerror="fallbackPic(this)"
+              alt="Male to Female Client Welcome at Aroma Home Massage Service"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Male-to-Female Client Welcome</h3>
+            <p>Warm, respectful greeting aur consultation before every male-to-female session.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Male-to-Female Massage Sessions -->
+  <section id="sessions" style="background:#efeae0;">
+    <div class="container">
+      <div class="section-head">
+        <h2>Male-to-Female Massage Sessions</h2>
+        <p>Back, Shoulder, Oil, Body-to-Body aur Home Visit — har card mein male-to-female massage photo code.</p>
+      </div>
+      <div class="grid-5">
+        <!-- BACK MASSAGE PIC CODE (Male to Female) -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-m2f-back"
+              src="https://www.slkimgs.com/biz-live/img/photos-11530421-17827152567583384.jpeg"
+              data-label="M2F Back Massage"
+              onerror="fallbackPic(this)"
+              alt="Male to Female Back Massage Session"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Back Massage</h3>
+            <p>Male-to-female back stiffness aur tension relief session.</p>
+            <span class="price-tag">₹1,499 / 60 min</span>
+          </div>
+        </article>
+
+        <!-- SHOULDER MASSAGE PIC CODE (Male to Female) -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-m2f-shoulder"
+              src="https://www.slkimgs.com/biz-live/img/photos-11530421-17827152567583384.jpeg"
+              data-label="M2F Shoulder Relief"
+              onerror="fallbackPic(this)"
+              alt="Male to Female Shoulder Massage Session"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Shoulder Relief</h3>
+            <p>Neck aur shoulder relaxation male-to-female therapy.</p>
+            <span class="price-tag">₹1,299 / 45 min</span>
+          </div>
+        </article>
+
+        <!-- OIL MASSAGE PIC CODE (Male to Female) -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-m2f-oil"
+              src="https://www.slkimgs.com/biz-live/img/photos-11530421-17827152567583384.jpeg"
+              data-label="M2F Aroma Oil"
+              onerror="fallbackPic(this)"
+              alt="Male to Female Full Body Oil Massage"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Aroma Oil Massage</h3>
+            <p>Warm herbal oil ke saath male-to-female oil massage.</p>
+            <span class="price-tag">₹1,999 / 60 min</span>
+          </div>
+        </article>
+
+        <!-- BODY TO BODY MASSAGE PIC CODE (Male to Female) -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-body-to-body"
+              src="https://www.slkimgs.com/biz-live/img/photos-11530421-17827152567583384.jpeg"
+              data-label="M2F Body to Body"
+              onerror="fallbackPic(this)"
+              alt="Male to Female Body to Body Massage Session"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Body-to-Body Massage</h3>
+            <p>Full-contact glide therapy with warm oil on request.</p>
+            <span class="price-tag">₹2,999 / 60 min</span>
+          </div>
+        </article>
+
+        <!-- HOME VISIT PIC CODE (Male to Female) -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              id="pic-m2f-home"
+              src="https://www.slkimgs.com/biz-live/img/photos-11530421-17827152567583384.jpeg"
+              data-label="M2F Home Visit"
+              onerror="fallbackPic(this)"
+              alt="Male to Female Home Visit Massage Service"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Home Visit Service</h3>
+            <p>Gurugram &amp; NCR home visit male-to-female care.</p>
+            <span class="price-tag">₹2,799 / 60 min</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rate List Table + Rate Cards -->
+  <section id="rates">
+    <div class="container">
+      <div class="section-head">
+        <h2>Male-to-Female &amp; Body-to-Body Rate List</h2>
+        <p>Transparent pricing table aur quick rate cards (taxes/travel agar applicable ho to confirm karein).</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Session Type</th>
+              <th>Duration</th>
+              <th>Location</th>
+              <th>Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Shoulder &amp; Neck Relief (Male-to-Female)</td>
+              <td>45 Minutes</td>
+              <td>Gurugram Studio</td>
+              <td><strong>₹1,299</strong></td>
+            </tr>
+            <tr>
+              <td>Back Therapy (Male-to-Female)</td>
+              <td>60 Minutes</td>
+              <td>Gurugram Studio</td>
+              <td><strong>₹1,499</strong></td>
+            </tr>
+            <tr>
+              <td>Full Body Oil Massage (Male-to-Female)</td>
+              <td>60 Minutes</td>
+              <td>Gurugram Studio</td>
+              <td><strong>₹1,999</strong></td>
+            </tr>
+            <tr>
+              <td>Home Visit Male-to-Female Session</td>
+              <td>60 Minutes</td>
+              <td>Gurugram Home Visit</td>
+              <td><strong>₹2,799</strong></td>
+            </tr>
+            <tr>
+              <td>Body-to-Body Massage Session</td>
+              <td>60 Minutes</td>
+              <td>Gurugram Studio / By Request</td>
+              <td><strong>₹2,999</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3>Starter Card — ₹1,299</h3>
+            <p>45 Min Shoulder &amp; Back focus at Gurugram Studio.</p>
+            <a href="#booking" class="btn btn-primary" style="margin-top:12px;">Select Starter</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>Signature Card — ₹1,999</h3>
+            <p>60 Min Full Body Oil Massage with warm towels.</p>
+            <a href="#booking" class="btn btn-primary" style="margin-top:12px;">Select Signature</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>Body-to-Body Card — ₹2,999</h3>
+            <p>60 Min Body-to-Body Session — WhatsApp confirm karein.</p>
+            <a href="#booking" class="btn btn-whatsapp" style="margin-top:12px;">Book Body-to-Body</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form (Direct WhatsApp) + Google Maps -->
+  <section id="booking" style="background:#efeae0;">
+    <div class="container">
+      <div class="section-head">
+        <h2>Direct WhatsApp Booking &amp; Location</h2>
+        <p>Form bharein aur seedha <strong>+91 92891 31378</strong> ke WhatsApp par booking message bhejein.</p>
+      </div>
+      <div class="grid-2">
+        <div class="booking-box">
+          <form id="whatsappBookingForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="clientName">Aapka Naam</label>
+                <input id="clientName" type="text" required placeholder="e.g. Priya Sharma" />
+              </div>
+              <div class="field">
+                <label for="clientPhone">Mobile / WhatsApp Number</label>
+                <input id="clientPhone" type="tel" required placeholder="e.g. +91 98XXXXXXXX" />
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="sessionType">Select Session</label>
+                <select id="sessionType">
+                  <option value="Shoulder & Neck Relief (₹1,299)">Shoulder &amp; Neck Relief (₹1,299)</option>
+                  <option value="Back Therapy (₹1,499)">Back Therapy (₹1,499)</option>
+                  <option value="Full Body Oil Massage (₹1,999)">Full Body Oil Massage (₹1,999)</option>
+                  <option value="Home Visit Session (₹2,799)">Home Visit Session (₹2,799)</option>
+                  <option value="Body-to-Body Massage (₹2,999)">Body-to-Body Massage (₹2,999)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="visitTime">Preferred Date &amp; Time</label>
+                <input id="visitTime" type="text" placeholder="e.g. Today 4:00 PM" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="visitAddress">Address / Notes (Home Visit ke liye area likhein)</label>
+              <textarea id="visitAddress" rows="3" placeholder="Gurugram Studio ya Home Visit address..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-whatsapp" style="width:100%;">Send Booking on WhatsApp</button>
+          </form>
+        </div>
+
+        <iframe
+          class="map-frame"
+          title="Aroma Home Massage Service Gurugram Map"
+          src="https://www.google.com/maps?q=Emaar+The+Palm+Square,+Golf+Course+Ext+Rd,+Sector+66,+Gurugram,+Haryana+122101&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <details open>
+        <summary>Kya Male-to-Female, Body-to-Body aur Home Visit available hain?</summary>
+        <p>Haan, aap WhatsApp ya call (+91 92891 31378) par slot, terms aur availability confirm karke book kar sakte hain.</p>
+      </details>
+      <details>
+        <summary>Gurugram studio ka exact address kya hai?</summary>
+        <p>G-21 Of Side Emaar The Palm Square, Golf Course Ext Rd, Sector 66, Gurugram, Haryana 122101.</p>
+      </details>
+      <details>
+        <summary>Booking kaise confirm hoti hai?</summary>
+        <p>Upar diye gaye form se direct WhatsApp message bhejein ya seedha call karke timing lock karein.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>Aroma Home Massage Service</h4>
+        <p>Male-to-female, body-to-body, back, shoulder, oil &amp; home visit sessions in Sector 66, Gurugram.</p>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>G-21 Of Side Emaar The Palm Square, Golf Course Ext Rd, Sector 66, Gurugram, Haryana 122101</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Phone / WhatsApp: <a href="tel:+919289131378">+91 92891 31378</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call & WhatsApp Buttons -->
+  <div class="floating-cta">
+    <a href="tel:+919289131378" class="float-btn float-call">Call Now</a>
+    <a href="https://wa.me/919289131378?text=Hello%20Aroma%20Home%20Massage%20Service%2C%20mujhe%20booking%20karni%20hai." target="_blank" rel="noopener" class="float-btn float-wa">WhatsApp</a>
+  </div>
+
+  <script>
+    function fallbackPic(img) {
+      if (img.dataset.fbDone) return;
+      img.dataset.fbDone = "1";
+      const label = img.dataset.label || "Male to Female Massage";
+      const canvas = document.createElement("canvas");
+      canvas.width = 800;
+      canvas.height = 600;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#1f5c4d";
+      ctx.fillRect(0, 0, 800, 600);
+      ctx.fillStyle = "#f5efe2";
+      ctx.font = "bold 36px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(label, 400, 290);
+      ctx.font = "22px sans-serif";
+      ctx.fillStyle = "#d8cbb0";
+      ctx.fillText("Aroma Home Massage Service - Gurugram", 400, 340);
+      img.src = canvas.toDataURL("image/png");
+    }
+
+    document.getElementById("whatsappBookingForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const phone = document.getElementById("clientPhone").value.trim();
+      const session = document.getElementById("sessionType").value;
+      const time = document.getElementById("visitTime").value.trim() || "Flexible";
+      const address = document.getElementById("visitAddress").value.trim() || "Gurugram Studio";
+
+      const msg =
+        `Namaste Aroma Home Massage Service,%0A` +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+        `Session: ${encodeURIComponent(session)}%0A` +
+        `Time: ${encodeURIComponent(time)}%0A` +
+        `Location/Notes: ${encodeURIComponent(address)}`;
+
+      window.open(`https://wa.me/919289131378?text=${msg}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
